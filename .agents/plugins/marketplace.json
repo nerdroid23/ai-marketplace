@@ -1,0 +1,20 @@
+{
+  "name": "personal-marketplace",
+  "interface": {
+    "displayName": "Personal Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "beads-workflow",
+      "source": {
+        "source": "local",
+        "path": "./plugins/beads-workflow"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
