@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "personal-marketplace",
+  "description": "Structured workflows for claiming, closing, creating, and reviewing beads issues",
+  "owner": {
+    "name": "Joe Sylnice"
+  },
+  "plugins": [
+    {
+      "name": "beads-workflow",
+      "description": "Enforces consistent process for beads issue lifecycle: create, claim, review, and close with quality gates",
+      "category": "development",
+      "source": "./plugins/beads-workflow",
+      "version": "1.0.0"
+    }
+  ]
+}

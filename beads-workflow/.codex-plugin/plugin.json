@@ -1,0 +1,24 @@
+{
+  "name": "beads-workflow",
+  "version": "1.0.0",
+  "description": "Codex CLI workflows for creating, claiming, reviewing, and closing bd/beads issues.",
+  "author": {
+    "name": "Joe Sylnice"
+  },
+  "keywords": ["beads", "bd", "issues", "workflow"],
+  "skills": "./skills-codex/",
+  "interface": {
+    "displayName": "Beads Workflow for Codex",
+    "shortDescription": "Structured bd issue workflows for Codex CLI.",
+    "longDescription": "Provides Codex-native skills for creating, claiming, reviewing, and closing bd/beads issues with quality gates and consistent issue hygiene.",
+    "developerName": "Joe Sylnice",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "defaultPrompt": [
+      "Claim bd-123 and summarize the work.",
+      "Create a beads issue for this bug.",
+      "Close bd-123 after running quality gates."
+    ],
+    "brandColor": "#2563EB"
+  }
+}

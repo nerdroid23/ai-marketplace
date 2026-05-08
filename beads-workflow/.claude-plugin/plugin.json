@@ -1,0 +1,9 @@
+{
+  "name": "beads-workflow",
+  "description": "Structured workflows for claiming, closing, and reviewing beads issues. Enforces quality gates and consistent process.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Joe Sylnice"
+  },
+  "skills": "./skills-claude/"
+}
